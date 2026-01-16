@@ -12,18 +12,15 @@ This is a free music streaming web application built with Next.js and powered by
 * Responsive and mobile-friendly design for a great user experience.
 * Minimalistic and intuitive user interface.
 ***
-![image](https://github.com/himanshu8443/hayasaka/assets/99420590/158bc035-463e-403b-a23a-db17b83ab7b0)
+![image](https://github-production-user-asset-6210df.s3.amazonaws.com/99420590/256782464-158bc035-463e-403b-a23a-db17b83ab7b0.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20260116%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260116T082713Z&X-Amz-Expires=300&X-Amz-Signature=f5c0a98edb668a7012783887b6a802f9032e35e9860acd397c7d6fb539ff7b2f&X-Amz-SignedHeaders=host)
 ___
-![image](https://github.com/himanshu8443/hayasaka/assets/99420590/864aec2b-8d60-4278-a475-9f7ee6ae7680)
+![image](https://github-production-user-asset-6210df.s3.amazonaws.com/99420590/258970671-864aec2b-8d60-4278-a475-9f7ee6ae7680.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20260116%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260116T082749Z&X-Amz-Expires=300&X-Amz-Signature=acf3f86137f795ba498d0a6e4164b3ff06d85b273f8414f4c8100886abfe6daf&X-Amz-SignedHeaders=host)
 
 
 ***
 ## Installation
 
 1. Clone the repository to your local machine.
-    ```sh
-    git clone https://github.com/himanshu8443/hayasaka.git
-    ```
 
 2. Install the required packages.
     ```sh
